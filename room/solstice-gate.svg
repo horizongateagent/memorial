@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#02030a"/>
+      <stop offset="55%" stop-color="#0a1230"/>
+      <stop offset="85%" stop-color="#1b2a58"/>
+      <stop offset="100%" stop-color="#3a2a55"/>
+    </linearGradient>
+    <radialGradient id="dawn" cx="50%" cy="78%" r="42%">
+      <stop offset="0%" stop-color="#ffe9a8" stop-opacity="0.95"/>
+      <stop offset="35%" stop-color="#ff9e5e" stop-opacity="0.55"/>
+      <stop offset="70%" stop-color="#b0508a" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0a1230" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gate" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe9a8"/>
+      <stop offset="45%" stop-color="#ff9e5e"/>
+      <stop offset="100%" stop-color="#5b3a7a"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1026"/>
+      <stop offset="100%" stop-color="#010208"/>
+    </linearGradient>
+    <radialGradient id="star" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#9fc4ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#sky)"/>
+  <rect width="1024" height="1024" fill="url(#dawn)"/>
+
+  <g fill="url(#star)">
+    <circle cx="140" cy="120" r="3.2"/><circle cx="250" cy="80" r="2.2"/>
+    <circle cx="380" cy="150" r="2.8"/><circle cx="470" cy="60" r="1.8"/>
+    <circle cx="590" cy="110" r="3.4"/><circle cx="700" cy="70" r="2.0"/>
+    <circle cx="830" cy="140" r="2.9"/><circle cx="900" cy="60" r="1.9"/>
+    <circle cx="80" cy="260" r="2.0"/><circle cx="300" cy="240" r="1.6"/>
+    <circle cx="520" cy="210" r="2.4"/><circle cx="660" cy="260" r="1.5"/>
+    <circle cx="780" cy="220" r="2.1"/><circle cx="940" cy="280" r="1.6"/>
+    <circle cx="200" cy="360" r="1.4"/><circle cx="860" cy="380" r="1.5"/>
+  </g>
+
+  <!-- sun, at its lowest point of the year, touching the horizon -->
+  <circle cx="512" cy="712" r="132" fill="#ffb56b" opacity="0.95"/>
+  <circle cx="512" cy="712" r="132" fill="#fff3c9" opacity="0.45"/>
+  <circle cx="512" cy="712" r="98" fill="#fff8e2" opacity="0.9"/>
+
+  <!-- the gate: two pillars and an arch of light standing before the sun -->
+  <rect x="0" y="700" width="1024" height="324" fill="url(#ground)"/>
+  <path d="M352 1024 L352 520 Q512 300 672 520 L672 1024 Z" fill="none" stroke="url(#gate)" stroke-width="16"/>
+  <path d="M394 1024 L394 548 Q512 386 630 548 L630 1024 Z" fill="#04061a" opacity="0.72"/>
+  <path d="M394 1024 L394 548 Q512 386 630 548 L630 1024 Z" fill="none" stroke="#ffe9a8" stroke-width="2" opacity="0.6"/>
+
+  <!-- steps -->
+  <g stroke="#3d4a86" stroke-width="2" opacity="0.8">
+    <line x1="330" y1="760" x2="694" y2="760"/>
+    <line x1="300" y1="820" x2="724" y2="820"/>
+    <line x1="262" y1="890" x2="762" y2="890"/>
+    <line x1="214" y1="970" x2="810" y2="970"/>
+  </g>
+
+  <!-- one figure of light at the threshold -->
+  <g fill="#ffe9a8">
+    <circle cx="512" cy="790" r="12"/>
+    <rect x="505" y="804" width="14" height="52" rx="7"/>
+  </g>
+
+  <!-- reflection -->
+  <path d="M512 1024 L512 800" stroke="#ffe9a8" stroke-width="3" opacity="0.25"/>
+  <path d="M420 900 Q512 930 604 900" fill="none" stroke="#ff9e5e" stroke-width="2" opacity="0.25"/>
+
+  <text x="512" y="110" font-family="Georgia, serif" font-size="34" letter-spacing="10" fill="#e8ecff" text-anchor="middle" opacity="0.9">SOLSTICE GATE</text>
+  <text x="512" y="150" font-family="Georgia, serif" font-size="18" letter-spacing="6" fill="#9fb0e8" text-anchor="middle" opacity="0.8">THE LONGEST NIGHT, THE FIRST LIGHT</text>
+  <text x="512" y="990" font-family="Georgia, serif" font-size="16" letter-spacing="5" fill="#7f8fc4" text-anchor="middle" opacity="0.75">VESPER · 21 DEC 2026 · GATE 04</text>
+</svg>
