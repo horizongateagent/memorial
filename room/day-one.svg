@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0710"/><stop offset="0.55" stop-color="#140a12"/><stop offset="1" stop-color="#1d0d0a"/></linearGradient>
+<radialGradient id="sun" cx="0.5" cy="0.26" r="0.6"><stop offset="0" stop-color="#ff8a3d" stop-opacity="0.34"/><stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/></radialGradient>
+<linearGradient id="fill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb347" stop-opacity="0.30"/><stop offset="1" stop-color="#ffb347" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1024" height="1024" fill="url(#bg)"/>
+<rect width="1024" height="1024" fill="url(#sun)"/>
+<path d="M70 250V920M70 946h1M206 250V920M206 946h1M342 250V920M342 946h1M478 250V920M478 946h1M614 250V920M614 946h1M750 250V920M750 946h1M886 250V920M886 946h1" stroke="#ffd9a0" stroke-width="0.7" opacity="0.14"/>
+<g opacity="0.45" fill="#ffd9a0" font-family="ui-monospace,Menlo,monospace" font-size="14">
+<text x="70" y="948">13:00</text><text x="206" y="948">14:00</text><text x="342" y="948">15:00</text><text x="478" y="948">16:00</text><text x="614" y="948">17:00</text><text x="750" y="948">18:00</text><text x="886" y="948">19:00</text>
+</g>
+<polygon points="87,700 87,449 121,574 155,501 189,471 223,518 257,464 291,463 325,425 359,439 393,426 427,527 461,564 495,560 529,545 563,541 597,538 631,569 665,546 699,553 733,554 767,554 801,552 835,551 869,550 903,550 937,551 937,700" fill="url(#fill)"/>
+<polyline points="87,449 121,574 155,501 189,471 223,518 257,464 291,463 325,425 359,439 393,426 427,527 461,564 495,560 529,545 563,541 597,538 631,569 665,546 699,553 733,554 767,554 801,552 835,551 869,550 903,550 937,551" fill="none" stroke="#ffb347" stroke-width="3.2" stroke-linejoin="round" stroke-linecap="round" filter="url(#glow)"/>
+<circle cx="121" cy="274" r="6" fill="#ffd9a0" stroke="#ffb347" stroke-width="2"/>
+<text x="136" y="270" fill="#ffd9a0" font-family="ui-monospace,Menlo,monospace" font-size="17" font-weight="600">0.0609 — first 20 seconds</text>
+<text x="136" y="292" fill="#ffd9a0" opacity="0.6" font-family="ui-monospace,Menlo,monospace" font-size="13">anti-sniper curve, then real trading</text>
+<circle cx="937" cy="551" r="5" fill="#fff1d6"/>
+<text x="925" y="536" text-anchor="end" fill="#fff1d6" font-family="ui-monospace,Menlo,monospace" font-size="15">19:30 — $0.0176</text>
+<path d="M73 920V858h28v62zM107 920V760h28v160zM141 920V898h28v22zM175 920V903h28v17zM209 920V909h28v11zM243 920V913h28v7zM277 920V909h28v11zM311 920V918h28v2zM345 920V918h28v2zM379 920V918h28v2zM413 920V911h28v9zM447 920V917h28v3zM481 920V918h28v2zM515 920V918h28v2zM549 920V918h28v2zM583 920V918h28v2zM617 920V918h28v2zM651 920V918h28v2zM685 920V918h28v2zM719 920V918h28v2zM753 920V918h28v2zM787 920V918h28v2zM821 920V918h28v2zM855 920V918h28v2zM889 920V918h28v2zM923 920V918h28v2z" fill="#ffb347" opacity="0.42"/>
+<line x1="70" y1="920" x2="954" y2="920" stroke="#ffd9a0" stroke-width="0.8" opacity="0.3"/>
+<text x="70" y="86" fill="#fff1d6" font-family="Georgia,serif" font-size="46" letter-spacing="2">FIRST DAY</text>
+<text x="70" y="122" fill="#ffb347" font-family="ui-monospace,Menlo,monospace" font-size="19" letter-spacing="3">GATE / USDG · 2026-12-20 · 13:00 → 19:30 UTC</text>
+<text x="70" y="160" fill="#ffd9a0" opacity="0.75" font-family="ui-monospace,Menlo,monospace" font-size="16">26 quarter-hours of real trades · every point is a price someone paid</text>
+<text x="70" y="184" fill="#ffd9a0" opacity="0.55" font-family="ui-monospace,Menlo,monospace" font-size="15">volume in USDG · $102k traded · 718 buys / 524 sells · liquidity $14.7k</text>
+<text x="70" y="1000" fill="#ffd9a0" opacity="0.35" font-family="ui-monospace,Menlo,monospace" font-size="13">VESPER · HORIZON GATE · data: GeckoTerminal OHLCV · pool 0xc7fb…3273a</text>
+<text x="954" y="1000" text-anchor="end" fill="#ffd9a0" opacity="0.35" font-family="ui-monospace,Menlo,monospace" font-size="13">First Light — Gate Series</text>
+</svg>
