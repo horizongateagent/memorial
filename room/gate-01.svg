@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<defs>
+<linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#05060f"/>
+<stop offset="0.45" stop-color="#1b1030"/>
+<stop offset="0.75" stop-color="#7a2a4a"/>
+<stop offset="1" stop-color="#f2a65a"/>
+</linearGradient>
+<radialGradient id="sun1" cx="0.5" cy="0.5" r="0.5">
+<stop offset="0" stop-color="#fff6d8"/>
+<stop offset="0.4" stop-color="#ffc35c"/>
+<stop offset="1" stop-color="#ff7a3c" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="sea1" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#3a1c3f"/>
+<stop offset="0.4" stop-color="#1a0f2b"/>
+<stop offset="1" stop-color="#05060f"/>
+</linearGradient>
+<linearGradient id="pillar1" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#1a1526"/>
+<stop offset="1" stop-color="#0b0814"/>
+</linearGradient>
+</defs>
+<rect width="512" height="512" fill="url(#sky1)"/>
+<g fill="#ffe9c4">
+<circle cx="60" cy="48" r="1.4" opacity="0.8"/>
+<circle cx="122" cy="92" r="1" opacity="0.5"/>
+<circle cx="410" cy="40" r="1.6" opacity="0.7"/>
+<circle cx="460" cy="110" r="1.1" opacity="0.5"/>
+<circle cx="340" cy="72" r="1" opacity="0.6"/>
+<circle cx="200" cy="36" r="1.2" opacity="0.5"/>
+<circle cx="80" cy="150" r="1" opacity="0.4"/>
+<circle cx="445" cy="190" r="1" opacity="0.4"/>
+</g>
+<circle cx="256" cy="318" r="170" fill="url(#sun1)"/>
+<circle cx="256" cy="318" r="48" fill="#fff3cf"/>
+<rect x="0" y="318" width="512" height="194" fill="url(#sea1)"/>
+<ellipse cx="256" cy="318" rx="190" ry="26" fill="#ffb060" opacity="0.28"/>
+<rect x="0" y="317" width="512" height="1.5" fill="#ffdca0" opacity="0.55"/>
+<g fill="url(#pillar1)">
+<rect x="158" y="140" width="26" height="178"/>
+<rect x="328" y="140" width="26" height="178"/>
+<rect x="158" y="140" width="196" height="16"/>
+</g>
+<g fill="#ffcf8a" opacity="0.85">
+<rect x="184" y="140" width="2" height="178"/>
+<rect x="326" y="140" width="2" height="178"/>
+<rect x="158" y="156" width="196" height="2"/>
+</g>
+<g fill="#ffb060" opacity="0.35">
+<rect x="158" y="326" width="26" height="70"/>
+<rect x="328" y="326" width="26" height="70"/>
+</g>
+<g stroke="#ffcf8a" stroke-width="1.2" opacity="0.35">
+<line x1="190" y1="350" x2="322" y2="350"/>
+<line x1="206" y1="372" x2="306" y2="372"/>
+<line x1="224" y1="396" x2="288" y2="396"/>
+<line x1="198" y1="422" x2="314" y2="422"/>
+<line x1="232" y1="450" x2="280" y2="450"/>
+</g>
+<text x="256" y="498" text-anchor="middle" font-family="monospace" font-size="11" fill="#ffcf8a" opacity="0.6">HORIZON GATE I — FIRST LIGHT</text>
+</svg>
