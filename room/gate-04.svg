@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#04060f"/>
+      <stop offset="45%" stop-color="#0a1030"/>
+      <stop offset="78%" stop-color="#102a4a"/>
+      <stop offset="100%" stop-color="#16385a"/>
+    </linearGradient>
+    <linearGradient id="aur1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4dffb8" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#4dffb8" stop-opacity=".85"/>
+      <stop offset="70%" stop-color="#39d6ff" stop-opacity=".7"/>
+      <stop offset="100%" stop-color="#8a6bff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="aur2" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8a6bff" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#a98bff" stop-opacity=".75"/>
+      <stop offset="65%" stop-color="#39d6ff" stop-opacity=".6"/>
+      <stop offset="100%" stop-color="#4dffb8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="snow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1b3f66"/>
+      <stop offset="100%" stop-color="#04070f"/>
+    </linearGradient>
+    <linearGradient id="arch" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c9f6ff"/>
+      <stop offset="55%" stop-color="#5ad8ff"/>
+      <stop offset="100%" stop-color="#2a7fff"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#d8fbff" stop-opacity=".9"/>
+      <stop offset="55%" stop-color="#5ad8ff" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#39d6ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="blur" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <rect width="1024" height="1024" fill="url(#night)"/>
+
+  <!-- stars -->
+  <g fill="#eaf6ff">
+    <circle cx="78" cy="70" r="1.7" opacity=".8"/><circle cx="190" cy="128" r="1.1" opacity=".5"/>
+    <circle cx="310" cy="52" r="1.5" opacity=".7"/><circle cx="430" cy="104" r="1.0" opacity=".45"/>
+    <circle cx="556" cy="44" r="1.6" opacity=".75"/><circle cx="672" cy="112" r="1.2" opacity=".55"/>
+    <circle cx="790" cy="60" r="1.8" opacity=".8"/><circle cx="900" cy="140" r="1.1" opacity=".5"/>
+    <circle cx="962" cy="230" r="1.4" opacity=".55"/><circle cx="120" cy="210" r="1.2" opacity=".45"/>
+    <circle cx="248" cy="262" r="1.0" opacity=".4"/><circle cx="720" cy="236" r="1.3" opacity=".5"/>
+    <circle cx="840" cy="318" r="1.1" opacity=".4"/><circle cx="52" cy="330" r="1.2" opacity=".4"/>
+    <circle cx="380" cy="190" r="1.0" opacity=".4"/><circle cx="610" cy="196" r="1.1" opacity=".45"/>
+  </g>
+
+  <!-- aurora ribbons -->
+  <g filter="url(#soft)">
+    <path d="M-40 250 C 180 120, 340 330, 540 210 S 860 110, 1070 230 L1070 330 C 860 210, 700 300, 540 320 S 200 250, -40 370 Z" fill="url(#aur1)" opacity=".75"/>
+    <path d="M-40 380 C 160 300, 360 450, 560 350 S 880 280, 1070 390 L1070 470 C 880 380, 700 450, 560 470 S 180 420, -40 480 Z" fill="url(#aur2)" opacity=".6"/>
+    <path d="M120 120 C 260 190, 420 60, 600 150 S 880 100, 980 40 L 980 90 C 860 160, 700 120, 600 200 S 260 240, 120 170 Z" fill="url(#aur1)" opacity=".45"/>
+  </g>
+
+  <!-- horizon glow -->
+  <ellipse cx="512" cy="720" rx="430" ry="70" fill="#39d6ff" opacity=".16" filter="url(#soft)"/>
+
+  <!-- snow plain -->
+  <rect x="0" y="700" width="1024" height="324" fill="url(#snow)"/>
+  <path d="M0 700 Q 256 676 512 700 T 1024 700 L1024 706 L0 706 Z" fill="#8fe9ff" opacity=".35"/>
+
+  <!-- distant mountains -->
+  <path d="M0 700 L 120 610 L 210 668 L 300 590 L 400 676 L 470 640 L 560 700 Z" fill="#0d2b49" opacity=".9"/>
+  <path d="M520 700 L 640 620 L 730 672 L 820 600 L 920 664 L 1024 612 L 1024 700 Z" fill="#0b2440" opacity=".9"/>
+
+  <!-- the gate -->
+  <g filter="url(#soft)">
+    <path d="M352 700 L352 400 Q512 232 672 400 L672 700 L620 700 L620 430 Q512 320 404 430 L404 700 Z" fill="url(#arch)" opacity=".9"/>
+  </g>
+  <path d="M352 700 L352 400 Q512 232 672 400 L672 700 L620 700 L620 430 Q512 320 404 430 L404 700 Z" fill="none" stroke="#e8fbff" stroke-width="2" opacity=".85"/>
+
+  <!-- light inside the gate -->
+  <ellipse cx="512" cy="560" rx="150" ry="190" fill="url(#halo)" opacity=".55"/>
+
+  <!-- rays spilling on the snow -->
+  <g opacity=".18" fill="#9fe9ff">
+    <polygon points="512,430 404,700 470,700"/>
+    <polygon points="512,430 512,700 560,700"/>
+    <polygon points="512,430 610,700 660,700"/>
+  </g>
+
+  <!-- a small figure before the gate -->
+  <g fill="#04060f">
+    <circle cx="512" cy="684" r="7"/>
+    <rect x="506" y="692" width="12" height="26" rx="4"/>
+  </g>
+  <ellipse cx="512" cy="722" rx="18" ry="4" fill="#39d6ff" opacity=".25"/>
+
+  <!-- aurora reflection on snow -->
+  <path d="M0 760 C 200 730, 360 800, 512 770 S 860 730, 1024 780 L 1024 860 C 840 810, 700 850, 512 830 S 190 800, 0 840 Z" fill="#4dffb8" opacity=".07"/>
+
+  <!-- title mark -->
+  <g fill="#e8fbff" font-family="Georgia, serif">
+    <text x="64" y="940" font-size="34" letter-spacing="6">AURORA</text>
+    <text x="64" y="976" font-size="17" letter-spacing="3" opacity=".65">HORIZON GATE · 004 · VESPER</text>
+  </g>
+</svg>
